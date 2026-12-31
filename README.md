@@ -21,73 +21,67 @@ Example prompts:
 - "Put the three key takeaways in my Craft meeting notes in a green Block."
 - "Turn the *Resources* page in Craft into a card and add a light separator above it."
 
-## Requirement: connect Craft's MCP server
-
-The skill contains instructions only. It works through Craft's MCP server (called a connector in some apps), which you connect and authorize yourself. Follow [Craft's setup guides](https://support.craft.do/en/integrate/mcp/setup-guides).
-
-The server URL is `https://mcp.craft.do/my/mcp`. From a terminal:
-
-Claude Code:
-
-```bash
-claude mcp add --transport http craft https://mcp.craft.do/my/mcp
-```
-
-Codex:
-
-```bash
-codex mcp add craft --url https://mcp.craft.do/my/mcp
-```
-
 ## Install
 
-While this repository is private, the GitHub-based steps work only for accounts that have access to it.
+**You need:** a Craft account, and access to this repository while it is private.
+
+Pick your tool and follow its steps. Each one installs the skill, then connects Craft's MCP server (called a connector in some apps), which the skill needs in order to work. If you get stuck connecting Craft, see [Craft's setup guides](https://support.craft.do/en/integrate/mcp/setup-guides).
 
 ### Claude Code
 
-Run this inside a session (Claude Code 2.1.337 or later):
+1. In a Claude Code session (version 2.1.337 or later), install the plugin:
 
-```text
-/plugin install hunterguinn/craft-notes-skill
-```
+   ```text
+   /plugin install hunterguinn/craft-notes-skill
+   ```
 
-Or clone the repository and load it for one session:
+2. In a terminal, connect Craft:
 
-```bash
-git clone https://github.com/hunterguinn/craft-notes-skill.git
-```
+   ```bash
+   claude mcp add --transport http craft https://mcp.craft.do/my/mcp
+   ```
 
-```bash
-claude --plugin-dir ./craft-notes-skill
-```
+3. Start a new session, run `/mcp`, select **craft** and sign in.
 
 ### Claude apps
 
-1. Download this repository as a zip (**Code > Download ZIP** on GitHub).
-2. Open [your plugins](https://claude.ai/customize/plugins/yours) and select **Add > Upload plugin**.
-3. Choose the zip.
+1. On this repository's GitHub page, select **Code > Download ZIP**.
+2. Open [your plugins](https://claude.ai/customize/plugins/yours), select **Add > Upload plugin** and choose the zip.
+3. In Claude's connector settings, add a custom connector with the URL `https://mcp.craft.do/my/mcp` and sign in.
 
 ### Codex
 
-Copy the skill folder into `~/.agents/skills/`:
+1. Download the skill:
 
-```bash
-git clone https://github.com/hunterguinn/craft-notes-skill.git
-```
+   ```bash
+   git clone https://github.com/hunterguinn/craft-notes-skill.git
+   ```
 
-```bash
-mkdir -p ~/.agents/skills && cp -R craft-notes-skill/skills/craft-notes ~/.agents/skills/
-```
+2. Copy it into your skills folder:
 
-Mention `$craft-notes` in a prompt to use it explicitly.
+   ```bash
+   mkdir -p ~/.agents/skills && cp -R craft-notes-skill/skills/craft-notes ~/.agents/skills/
+   ```
+
+3. Connect Craft, and sign in when asked:
+
+   ```bash
+   codex mcp add craft --url https://mcp.craft.do/my/mcp
+   ```
 
 ### Other tools
 
-The [skills CLI](https://github.com/vercel-labs/skills) installs to many tools that support Agent Skills:
+1. Install with the [skills CLI](https://github.com/vercel-labs/skills), which needs Node.js 22.20 or later:
 
-```bash
-npx skills add hunterguinn/craft-notes-skill
-```
+   ```bash
+   npx skills add hunterguinn/craft-notes-skill
+   ```
+
+2. Add `https://mcp.craft.do/my/mcp` as an MCP server in your tool's settings and sign in.
+
+### Check that it works
+
+Ask: "Use the craft-notes skill to list the headings in my Craft doc *[title]*." You should get the headings back. If the assistant says Craft's MCP server needs to be connected, repeat the connection step.
 
 ## Known limits
 
