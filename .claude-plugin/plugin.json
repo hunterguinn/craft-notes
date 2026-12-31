@@ -1,0 +1,13 @@
+{
+  "name": "craft-notes",
+  "displayName": "Craft Notes (Unofficial)",
+  "version": "1.0.0",
+  "description": "Unofficial skill for creating, editing and formatting documents in the Craft notes app through Craft's MCP server, without losing existing styles. Requires Craft's MCP server to be connected.",
+  "author": {
+    "name": "hunterguinn",
+    "url": "https://github.com/hunterguinn"
+  },
+  "repository": "https://github.com/hunterguinn/craft-notes-skill",
+  "license": "MIT",
+  "keywords": ["craft", "notes", "documents", "formatting", "mcp"]
+}
