@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="504" viewBox="0 0 1200 504" role="img" aria-labelledby="title desc">
+  <title id="title">Editing one part of a Craft table</title>
+  <desc id="desc">A budget table after one request. The Item column is wider and the Total cell is green. The bold text, highlight and other cells are unchanged.</desc>
+  <rect width="1200" height="504" rx="26" fill="#DDF5EC"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" fill="#241B33">
+    <text x="600" y="64" font-size="28" font-weight="600" text-anchor="middle">“Color the Total cell green and make the first column wider.”</text>
+    <rect x="48" y="146" width="1104" height="310" rx="14" fill="#FFFFFF"/>
+    <path d="M1152 394v48a14 14 0 0 1-14 14H876v-62Z" fill="#7BE9D5"/>
+    <path d="M48 208h1104M48 270h1104M48 332h1104M48 394h1104M600 146v310M876 146v310" stroke="#D5CEDF" stroke-width="2"/>
+    <g fill="none" stroke="#17664F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M416 120h180m-12-10 12 10-12 10"/><path d="M416 150v302" stroke-dasharray="2 9"/></g>
+    <rect x="70" y="284" width="118" height="36" rx="5" fill="#FCF193"/>
+    <g font-size="25">
+      <g font-weight="700"><text x="76" y="186">Item</text><text x="628" y="186">Qty</text><text x="904" y="186">Cost</text></g>
+      <text x="76" y="248" font-weight="700">Camera</text><text x="628" y="248">1</text><text x="904" y="248">400</text>
+      <text x="76" y="311">Lens bag</text><text x="628" y="311">2</text><text x="904" y="311">60</text>
+      <text x="76" y="372">Tripod</text><text x="628" y="372">1</text><text x="904" y="372">90</text>
+      <text x="76" y="434" font-weight="700">Total</text><text x="904" y="434" font-weight="700">550</text>
+    </g>
+  </g>
+</svg>

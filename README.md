@@ -12,26 +12,65 @@ Rewriting a line in Craft with ordinary Markdown can strip its heading style, bo
 
 [Install it](#install) · [Try a prompt](#try-it) · [Known limits](#known-limits)
 
-## What it can do
+## Clean up a messy doc
 
-- **Reword safely.** Change a sentence and keep its heading, bold, links and highlights.
-- **Speak Craft.** Ask for a Title, Subtitle, Caption, Focus or Block by the name you see in the app.
-- **Tidy a messy doc.** Even out headings, fonts and colors without changing a word. You approve the plan first.
-- **Match another doc.** Give one document the look of another.
-- **Edit tables carefully.** Change a cell, color or column width and leave the rest alone.
-- **Style the details.** Add highlights, block colors, fonts, alignment, cards and separators.
-- **Style whole pages.** Set backdrops, page colors, covers and themes.
-- **Check its work.** The assistant reads the document back to confirm what was saved.
+Even out the headings, fonts and colors without changing a word. The assistant shows you its plan and waits for your OK.
+
+<p align="center">
+  <img src="./assets/readme/tidy.svg" width="100%" alt="Illustration of a launch plan before and after a tidy. Before, it mixes fonts, heading styles, text colors and box colors. After, they all match, and the words, bold and highlight are unchanged.">
+</p>
+
+## Match another doc
+
+Pick a document you like and give its look to another one: page colors, fonts, headings and boxes.
+
+<p align="center">
+  <img src="./assets/readme/match.svg" width="100%" alt="Illustration of three pages. Q1 plan has a cream page, blue serif heading and pale blue box. Q2 plan starts plain. Afterwards Q2 plan keeps its own words but has the look of Q1 plan.">
+</p>
+
+## Edit one part of a table
+
+Change a cell, color, column width or formula and leave the rest alone.
+
+<p align="center">
+  <img src="./assets/readme/table.svg" width="100%" alt="Illustration of a budget table after one request. The first column is wider and the Total cell is green. The bold text, the highlight and every other cell are unchanged.">
+</p>
+
+<p align="center"><sub>These pictures are illustrations of the results, not screenshots of Craft.</sub></p>
+
+## Also included
+
+| Ask for | What you get |
+| --- | --- |
+| **Safer rewording** | New wording with the same heading, bold, links and highlights |
+| **Craft's own names** | Title, Subtitle, Caption, Focus and Block, as you see them in the app |
+| **Small details** | Highlights, block colors, fonts, alignment, cards and separators |
+| **Whole-page style** | Backdrops, page colors, covers and themes |
+| **A final check** | The assistant reads the document back to confirm what was saved |
 
 ## Try it
 
-- "In my Craft doc *Trip plan*, highlight the booking deadline in yellow."
-- "Reword the second paragraph of my *Project brief* in Craft, but keep the bold and the links."
-- "Put the three key takeaways in my Craft meeting notes in a green Block."
-- "Clean up the formatting in my *Launch plan* in Craft, but don't change any words."
-- "Make my Craft doc *Q2 plan* look like *Q1 plan*."
-- "In my Craft budget table, color the Total cell green and make the first column wider."
-- "Turn the *Resources* page in Craft into a card and add a light separator above it."
+Swap in the name of one of your own documents:
+
+```text
+Clean up the formatting in my Launch plan in Craft, but don't change any words.
+```
+
+```text
+Make my Craft doc Q2 plan look like Q1 plan.
+```
+
+```text
+In my Craft budget table, color the Total cell green and make the first column wider.
+```
+
+```text
+Reword the second paragraph of my Project brief in Craft, but keep the bold and the links.
+```
+
+```text
+Put the three key takeaways in my Craft meeting notes in a green Block.
+```
 
 ## Install
 
@@ -44,7 +83,7 @@ Pick your tool and follow its steps. Each one installs the skill, then connects 
 1. In a Claude Code session (version 2.1.337 or later), install the plugin:
 
    ```text
-   /plugin install hunterguinn/craft-notes-skill
+   /plugin install hunterguinn/craft-notes
    ```
 
 2. In a terminal, connect Craft:
@@ -66,13 +105,13 @@ Pick your tool and follow its steps. Each one installs the skill, then connects 
 1. Download the skill:
 
    ```bash
-   git clone https://github.com/hunterguinn/craft-notes-skill.git
+   git clone https://github.com/hunterguinn/craft-notes.git
    ```
 
 2. Copy it into your skills folder:
 
    ```bash
-   mkdir -p ~/.agents/skills && cp -R craft-notes-skill/skills/craft-notes ~/.agents/skills/
+   mkdir -p ~/.agents/skills && cp -R craft-notes/skills/craft-notes ~/.agents/skills/
    ```
 
 3. Connect Craft, and sign in when asked:
@@ -86,7 +125,7 @@ Pick your tool and follow its steps. Each one installs the skill, then connects 
 1. Install with the [skills CLI](https://github.com/vercel-labs/skills), which needs Node.js 22.20 or later:
 
    ```bash
-   npx skills add hunterguinn/craft-notes-skill
+   npx skills add hunterguinn/craft-notes
    ```
 
 2. Add `https://mcp.craft.do/my/mcp` as an MCP server in your tool's settings and sign in.
