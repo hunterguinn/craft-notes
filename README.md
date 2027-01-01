@@ -16,6 +16,9 @@ Rewriting a line in Craft with ordinary Markdown can strip its heading style, bo
 
 - **Reword safely.** Change a sentence and keep its heading, bold, links and highlights.
 - **Speak Craft.** Ask for a Title, Subtitle, Caption, Focus or Block by the name you see in the app.
+- **Tidy a messy doc.** Even out headings, fonts and colors without changing a word. You approve the plan first.
+- **Match another doc.** Give one document the look of another.
+- **Edit tables carefully.** Change a cell, color or column width and leave the rest alone.
 - **Style the details.** Add highlights, block colors, fonts, alignment, cards and separators.
 - **Style whole pages.** Set backdrops, page colors, covers and themes.
 - **Check its work.** The assistant reads the document back to confirm what was saved.
@@ -25,6 +28,9 @@ Rewriting a line in Craft with ordinary Markdown can strip its heading style, bo
 - "In my Craft doc *Trip plan*, highlight the booking deadline in yellow."
 - "Reword the second paragraph of my *Project brief* in Craft, but keep the bold and the links."
 - "Put the three key takeaways in my Craft meeting notes in a green Block."
+- "Clean up the formatting in my *Launch plan* in Craft, but don't change any words."
+- "Make my Craft doc *Q2 plan* look like *Q1 plan*."
+- "In my Craft budget table, color the Total cell green and make the first column wider."
 - "Turn the *Resources* page in Craft into a card and add a light separator above it."
 
 ## Install
@@ -93,7 +99,8 @@ Ask: "Use the craft-notes skill to list the headings in my Craft doc *[title]*."
 
 - **Text color:** single words can't have their own text color. Use a highlight, or color the whole block.
 - **Highlights:** there is no named orange, but a custom hex color works. Highlights can't be nested, and a `;` or `)` right after one has to go inside it.
-- **Removing a block color:** you can change a color but not reset it. Removing it means replacing the block, which can break links to it or lose its comments and nested content.
+- **Removing a block color:** you can change a color but not reset it. Removing it means replacing the block, which can break links to it or lose its comments and nested content. A tidy sets stray text to the default-looking color instead.
+- **Tables:** if a cell holds its own page, the table's colors, widths and rows can't be changed. Single cells still can.
 - **Saved styles:** Tailored Style and your own saved styles can't be applied by name.
 - **Preset colors:** the swatch hex values are approximate, sampled from a dark-mode screenshot.
 - **Batches:** if one command in a batch fails, the earlier ones have already been applied.
@@ -101,7 +108,7 @@ Ask: "Use the craft-notes skill to list the headings in my Craft doc *[title]*."
 
 ### Not tested yet
 
-The skill has been tested only with Claude. Codex and every other tool are untested, and so are cover images, image backdrops, themes, and copying one document's styling to another.
+The skill has been tested only with Claude. Codex and every other tool are untested, and so are cover images and image backdrops.
 
 ## Privacy
 

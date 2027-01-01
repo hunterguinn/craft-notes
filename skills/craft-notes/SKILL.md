@@ -1,6 +1,6 @@
 ---
 name: craft-notes
-description: Create, edit, format and style documents in the Craft notes app (craft.do) through Craft's MCP server or connector. Use whenever the user mentions Craft, a Craft doc, page, card, daily note or docs.craft.do link, or asks to highlight, color, restyle, reformat or reword anything stored in Craft, even for a small edit. Covers text styles, highlights, Focus and Block decorations, colors, fonts, alignment, cards, separators, backdrops, covers and themes. Not for Minecraft, craft projects or Craft CMS.
+description: Create, edit, format and style documents in the Craft notes app (craft.do) through Craft's MCP server or connector. Use whenever the user mentions Craft, a Craft doc, page, card, daily note or docs.craft.do link, or asks to highlight, color, restyle, reformat, tidy up or reword anything stored in Craft, make one Craft doc look like another, or edit a Craft table, even for a small edit. Covers text styles, highlights, Focus and Block decorations, colors, fonts, alignment, cards, separators, tables, backdrops, covers and themes. Not for Minecraft, craft projects or Craft CMS.
 ---
 
 # Craft notes
@@ -18,6 +18,13 @@ Commands below go in the `command` input of the `craft_read` and `craft_write` t
 5. **Report** what changed, include the document link the tool returned, and name anything that could not be applied.
 
 If the user's wording is ambiguous between two controls (for example "make it yellow": highlight, text color or Block background), infer from nearby formatting in the document; ask only if that does not settle it.
+
+## Bigger jobs
+
+Read the matching file before starting:
+
+- **Clean up a messy document, or make one match another:** [references/tidy-and-match.md](references/tidy-and-match.md). Show the plan and get a yes before changing anything.
+- **Edit or format a table:** [references/tables.md](references/tables.md).
 
 ## Rewording without losing formatting
 
@@ -128,7 +135,7 @@ blocks add --id PAGE --json [{"type":"page","textStyle":"card","cardLayout":"reg
 
 Separator block: `{"type":"line","lineStyle":"regular"}`. Weights are `strong`, `regular`, `light`, `extraLight` and `pageBreak`.
 
-Other blocks: `{"type":"code","rawCode":"...","language":"python"}`, `$formula$`, `[text](block://BLOCK_ID)`, `[text](date://YYYY-MM-DD)`. For tables, run `blocks learn table` first.
+Other blocks: `{"type":"code","rawCode":"...","language":"python"}`, `$formula$`, `[text](block://BLOCK_ID)`, `[text](date://YYYY-MM-DD)`. For tables, read [references/tables.md](references/tables.md) first.
 
 ## Style panel (whole page)
 
