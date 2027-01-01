@@ -76,7 +76,7 @@ Put the three key takeaways in my Craft meeting notes in a green Block.
 
 **You need:** a Craft account.
 
-Pick your tool and follow its steps. Each one installs the skill, then connects Craft's MCP server (called a connector in some apps), which the skill needs in order to work. If you get stuck connecting Craft, see [Craft's setup guides](https://support.craft.do/en/integrate/mcp/setup-guides).
+The skill works through Craft's own MCP server (called a connector in some apps). In Claude, the plugin already includes that connection, so you only sign in. For other tools, and if you get stuck, see [Craft's setup guides](https://support.craft.do/en/integrate/mcp/setup-guides).
 
 ### Claude Code
 
@@ -86,19 +86,13 @@ Pick your tool and follow its steps. Each one installs the skill, then connects 
    /plugin install hunterguinn/craft-notes
    ```
 
-2. In a terminal, connect Craft:
-
-   ```bash
-   claude mcp add --transport http craft https://mcp.craft.do/my/mcp
-   ```
-
-3. Start a new session, run `/mcp`, select **craft** and sign in.
+2. Start a new session, run `/mcp`, select the **craft** server and sign in to Craft.
 
 ### Claude apps
 
 1. On this repository's GitHub page, select **Code > Download ZIP**.
 2. Open [your plugins](https://claude.ai/customize/plugins/yours), select **Add > Upload plugin** and choose the zip.
-3. In Claude's connector settings, add a custom connector with the URL `https://mcp.craft.do/my/mcp` and sign in.
+3. On the plugin's page, find Craft under **Connectors**, connect it and sign in. On Team and Enterprise plans, an owner may need to add it first.
 
 ### Codex
 
@@ -114,11 +108,7 @@ Pick your tool and follow its steps. Each one installs the skill, then connects 
    mkdir -p ~/.agents/skills && cp -R craft-notes/skills/craft-notes ~/.agents/skills/
    ```
 
-3. Connect Craft, and sign in when asked:
-
-   ```bash
-   codex mcp add craft --url https://mcp.craft.do/my/mcp
-   ```
+3. Connect Craft by following the Codex steps in [Craft's setup guides](https://support.craft.do/en/integrate/mcp/setup-guides).
 
 ### Other tools
 
@@ -128,11 +118,11 @@ Pick your tool and follow its steps. Each one installs the skill, then connects 
    hunterguinn/craft-notes
    ```
 
-2. Add `https://mcp.craft.do/my/mcp` as an MCP server in your tool's settings and sign in.
+2. Connect Craft by following the steps for your tool in [Craft's setup guides](https://support.craft.do/en/integrate/mcp/setup-guides).
 
 ### Check that it works
 
-Ask: "Use the craft-notes skill to list the headings in my Craft doc *[title]*." You should get the headings back. If the assistant says Craft's MCP server needs to be connected, repeat the connection step.
+Ask: "Use the craft-notes skill to list the headings in my Craft doc *[title]*." You should get the headings back. If the assistant says Craft isn't connected, check that you're signed in to Craft.
 
 ## Known limits
 
@@ -151,7 +141,7 @@ The skill has been tested only with Claude. Codex and every other tool are untes
 
 ## Privacy
 
-This repository contains instructions only: no scripts, hooks or servers, and it collects nothing. When you use the skill, your assistant sends commands, including document text, to the Craft MCP server you connected. Craft's and your assistant's own privacy terms apply.
+This repository contains instructions and the address of Craft's own MCP server. It has no scripts or hooks, and it collects nothing. The server is run by Craft, not by this project. Its tools let your assistant read, create, edit and delete content in your Craft space. When you use the skill, your assistant sends commands, including document text, to that server. Craft's and your assistant's own privacy terms apply.
 
 ## License
 
