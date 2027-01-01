@@ -122,10 +122,10 @@ Pick your tool and follow its steps. Each one installs the skill, then connects 
 
 ### Other tools
 
-1. Install with the [skills CLI](https://github.com/vercel-labs/skills), which needs Node.js 22.20 or later:
+1. Follow the [skills CLI's own instructions](https://github.com/vercel-labs/skills#readme) to add a skill from GitHub. For the source repository, use:
 
-   ```bash
-   npx skills add hunterguinn/craft-notes
+   ```text
+   hunterguinn/craft-notes
    ```
 
 2. Add `https://mcp.craft.do/my/mcp` as an MCP server in your tool's settings and sign in.
